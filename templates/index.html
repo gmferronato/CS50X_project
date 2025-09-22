@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+
+{% block main %}
+<br>
+<div class="container text-center">
+    <form action = "/uploader" method = "POST"
+    enctype = "multipart/form-data">
+    <!-- <input type = "file" name = "file" />
+    <input type = "submit"/> -->
+    <br>
+        <div class="d-flex justify-content-center">
+            <div id="dropzone"></div>
+        </div>
+    </form>
+
+    <div class="d-flex justify-content-center">
+
+        <div class="div-index">
+            <div class="index_text">
+                <h6>Supported files: aiff, flac, m4a, mp3, ogg, wav</h6>
+            </div>
+        </div>
+
+    </div>
+</div>    
+
+{% endblock %}

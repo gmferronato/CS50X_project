@@ -1,0 +1,183 @@
+body {
+  background-color: whitesmoke;
+  background-repeat: no-repeat;
+  background-size: cover;
+  
+}
+
+main{
+  background-color: whitesmoke;
+  width: 100%;
+  height: 40vh;
+
+}
+
+#dropzone {
+  
+    margin-top: 50px;
+    border: 2px dashed black;
+    padding: 100px;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 50px;
+    color: #4CAF50;
+    cursor: pointer;
+    width: 550px;
+    height: 250px;
+    transition: background-color 0.5s ease;
+}
+
+/* #dropzone.dragover {
+    border-color: green;
+    color: green;
+} */
+
+
+.maintitle{
+  background-color: #4CAF50;
+  color: whitesmoke;
+  padding: 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-flow: row wrap;
+}
+
+
+.social_icons {
+  /* margin-left: 200px; */
+  margin-right: 20px;
+  margin-left: auto;
+  
+}
+.none {
+  margin-right: auto;
+  
+  height: auto;
+  width: 5%;
+}
+
+#title {
+  text-shadow: 3px 3px 10px #000000;
+  text-align: center;
+  position: relative;
+  justify-content: center;
+  
+}
+/* #dropzone:hover{
+  background-color: green;
+  color:whitesmoke;
+  border-color: black;
+} */
+
+.process{
+  padding: 50px;
+  text-align: center;
+}
+
+#process_button{
+  background-color: #4CAF50; /* Green */
+  border: 2px solid #4CAF50;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+}
+
+#dropdownMenuButton{
+  color: #4CAF50;
+  background-color: whitesmoke;
+  border: 2px solid #4CAF50;
+  padding: 12px 75px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 12px;
+  margin-top: 30px;
+
+}
+
+#process_button:active{
+  color: #4CAF50;
+  background-color: whitesmoke;
+  border: 2px solid #4CAF50;
+}
+
+.dropdown-menu {
+    color: #4CAF50;
+    font-size:small ;
+    width: 300px;
+    padding: 20px;
+  }
+  
+.form-group {
+    margin-bottom: 10px;
+  }
+  
+.btn-primary {
+    margin-top: 10px;
+  }
+
+.waveform {
+  max-width: 100%;
+  height: auto;
+}
+
+.index_text{
+  padding: 40px;
+}
+
+.div-index{
+  width: 550px;
+  height: 100px;
+  margin-top: 100px;
+  border-radius: 50px;
+  background-color: #4CAF50;
+  font-size: 18px;
+  text-align: center;
+}
+
+
+
+  footer{
+    position: fixed;
+    background-color: lightgray;
+    bottom: 0;
+    padding: 5px;
+    height: 40px;
+    width: 100%;
+    text-align: center;
+    font-size: medium;
+    color: rgb(87, 87, 87);
+}
+
+@media screen and (min-width: 281px) {
+
+  #dropzone:before {
+    content:'Drop files here! (Max size: 30MB)';
+  }
+}
+
+@media screen and (max-width: 280px) {
+
+  #dropzone:before {
+    content:'Drop!';
+  }
+
+
+}
+
+@media screen and (max-width: 992px) {
+  .social_icons {
+    /* margin-left: 200px; */
+
+    justify-content: center;
+    margin-right: 0;
+    margin-left: 0;
+    
+  }
+}

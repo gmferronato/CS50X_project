@@ -1,0 +1,14 @@
+os
+cs50
+Flask
+Flask-Session
+requests
+random
+soundfile
+numpy
+werkzeug
+pydub
+AudioSegment
+librosa
+samplerate
+resampy
